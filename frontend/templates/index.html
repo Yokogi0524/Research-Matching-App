@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Research Matching System</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h1>Research Matching System</h1>
+    </header>
+
+    <main>
+        <h2>研究室マッチングシステム</h2>
+
+        <p>
+            あなたに適した研究室を見つけましょう。
+        </p>
+
+        <button id="start-button">
+            アンケートを開始する
+        </button>
+    </main>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+
+</body>
+</html>
